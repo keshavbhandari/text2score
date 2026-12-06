@@ -1,0 +1,562 @@
+[
+  {
+    "prompt": "Write exactly 40 measures of a gentle classical piano miniature with a clear singing melody, with no pickup measure. Begin in C major, 4/4 time, at a quarter note = 88 BPM. At the start of measure 16, change the written key signature to G major and the tempo to a quarter note = 108 BPM. Establish the new tonal center and remain in G major at 108 BPM through measure 40. Measures 1–15 must stay in C major at 88 BPM. Keep the time signature at 4/4 throughout and make no other key or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 88,
+    "time_signature": "4/4",
+    "key_signature": "C major",
+    "instruments": "Piano",
+    "chords": "Before measure 16: C, Am7, Fmaj7, G7; from measure 16: G, Gmaj7, Bm7, Gmaj7, D7, G",
+    "id": 1,
+    "openai_plan": "Total Measures: 40\nGenre: classical piano\nInstruments: Piano\n\nMeasure: 1\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 4/4\nKey Signature: 0\nChords: [0, 4, 7]\n\nMeasure: 5\nInstruments: Piano\nPitch Range: 43–79\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 4/4\nKey Signature: 0\nChords: [0, 4, 7, 9]\n\nMeasure: 10\nInstruments: Piano\nPitch Range: 45–81\nNote Density: High\nTempo: 88 BPM\nTime Signature: 4/4\nKey Signature: 0\nChords: [0, 4, 5, 9]\n\nMeasure: 15\nInstruments: Piano\nPitch Range: 48–79\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 4/4\nKey Signature: 0\nChords: [2, 5, 7, 11]\n\nMeasure: 16\nInstruments: Piano\nPitch Range: 45–84\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 7, 11]\n\nMeasure: 21\nInstruments: Piano\nPitch Range: 43–81\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 6, 7, 11]\n\nMeasure: 26\nInstruments: Piano\nPitch Range: 48–79\nNote Density: High\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 6, 9, 11]\n\nMeasure: 30\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 6, 7, 11]\n\nMeasure: 35\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 2, 6, 9]\n\nMeasure: 40\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Low\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 7, 11]",
+    "total_measures": 40,
+    "experiment_type": "key_change",
+    "expected_changes": [
+      {
+        "measure": 16,
+        "attribute": "key_signature",
+        "from": "C major",
+        "to": "G major",
+        "from_accidentals": 0,
+        "to_accidentals": 1
+      },
+      {
+        "measure": 16,
+        "attribute": "tempo",
+        "from": 88,
+        "to": 108
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a peaceful classical duet for piano and cello with flowing eighth notes, with no pickup measure. Begin in G major, 4/4 time, at a quarter note = 72 BPM. At the start of measure 13, change the written key signature to D major and the tempo to a quarter note = 92 BPM. Establish the new tonal center and remain in D major at 92 BPM through measure 40. Measures 1–12 must stay in G major at 72 BPM. Keep the time signature at 4/4 throughout and make no other key or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 72,
+    "time_signature": "4/4",
+    "key_signature": "G major",
+    "instruments": "Piano, Violoncello",
+    "chords": "Before measure 13: G, Em7, Cmaj7, D7; from measure 13: D, Dmaj7, F#m7, Dmaj7, A7, D",
+    "id": 2,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Piano, Violoncello\n\nMeasure: 1\nInstruments: Piano, Violoncello\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 72 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 7, 11]\n\nMeasure: 4\nInstruments: Piano, Violoncello\nPitch Range: 40–79\nNote Density: Moderate\nTempo: 72 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 4, 7, 11]\n\nMeasure: 8\nInstruments: Piano, Violoncello\nPitch Range: 43–81\nNote Density: High\nTempo: 72 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 4, 7, 11]\n\nMeasure: 12\nInstruments: Piano, Violoncello\nPitch Range: 38–79\nNote Density: Moderate\nTempo: 72 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 2, 6, 9]\n\nMeasure: 13\nInstruments: Piano, Violoncello\nPitch Range: 40–84\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [2, 6, 9]\n\nMeasure: 18\nInstruments: Piano, Violoncello\nPitch Range: 36–81\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [1, 2, 6, 9]\n\nMeasure: 24\nInstruments: Piano, Violoncello\nPitch Range: 43–79\nNote Density: High\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [1, 4, 6, 9]\n\nMeasure: 29\nInstruments: Piano, Violoncello\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [1, 2, 6, 9]\n\nMeasure: 35\nInstruments: Piano, Violoncello\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [1, 4, 7, 9]\n\nMeasure: 40\nInstruments: Piano, Violoncello\nPitch Range: 36–76\nNote Density: Low\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [2, 6, 9]",
+    "total_measures": 40,
+    "experiment_type": "key_change",
+    "expected_changes": [
+      {
+        "measure": 13,
+        "attribute": "key_signature",
+        "from": "G major",
+        "to": "D major",
+        "from_accidentals": 1,
+        "to_accidentals": 2
+      },
+      {
+        "measure": 13,
+        "attribute": "tempo",
+        "from": 72,
+        "to": 92
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a graceful classical solo violin waltz with a single melodic line and no double stops, with no pickup measure. Begin in F major, 3/4 time, at a quarter note = 108 BPM. At the start of measure 17, change the written key signature to Bb major and the tempo to a quarter note = 88 BPM. Establish the new tonal center and remain in Bb major at 88 BPM through measure 40. Measures 1–16 must stay in F major at 108 BPM. Keep the time signature at 3/4 throughout and make no other key or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 108,
+    "time_signature": "3/4",
+    "key_signature": "F major",
+    "instruments": "Violin",
+    "chords": "None",
+    "id": 3,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Violin\n\nMeasure: 1\nInstruments: Violin\nPitch Range: 60–79\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 5\nInstruments: Violin\nPitch Range: 62–83\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 11\nInstruments: Violin\nPitch Range: 64–86\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 16\nInstruments: Violin\nPitch Range: 60–84\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 17\nInstruments: Violin\nPitch Range: 62–88\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None\n\nMeasure: 22\nInstruments: Violin\nPitch Range: 64–86\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None\n\nMeasure: 26\nInstruments: Violin\nPitch Range: 60–83\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None\n\nMeasure: 31\nInstruments: Violin\nPitch Range: 60–79\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None\n\nMeasure: 35\nInstruments: Violin\nPitch Range: 60–79\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None\n\nMeasure: 40\nInstruments: Violin\nPitch Range: 60–79\nNote Density: Low\nTempo: 88 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None",
+    "total_measures": 40,
+    "experiment_type": "key_change",
+    "expected_changes": [
+      {
+        "measure": 17,
+        "attribute": "key_signature",
+        "from": "F major",
+        "to": "Bb major",
+        "from_accidentals": -1,
+        "to_accidentals": -2
+      },
+      {
+        "measure": 17,
+        "attribute": "tempo",
+        "from": 108,
+        "to": 88
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a bright classical solo flute etude with a single melodic line, with no pickup measure. Begin in D major, 2/4 time, at a quarter note = 120 BPM. At the start of measure 11, change the written key signature to A major and the tempo to a quarter note = 144 BPM. Establish the new tonal center and remain in A major at 144 BPM through measure 40. Measures 1–10 must stay in D major at 120 BPM. Keep the time signature at 2/4 throughout and make no other key or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 120,
+    "time_signature": "2/4",
+    "key_signature": "D major",
+    "instruments": "Flute",
+    "chords": "None",
+    "id": 4,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Flute\n\nMeasure: 1\nInstruments: Flute\nPitch Range: 64–79\nNote Density: Moderate\nTempo: 120 BPM\nTime Signature: 2/4\nKey Signature: 2\nChords: None\n\nMeasure: 3\nInstruments: Flute\nPitch Range: 62–83\nNote Density: Moderate\nTempo: 120 BPM\nTime Signature: 2/4\nKey Signature: 2\nChords: None\n\nMeasure: 7\nInstruments: Flute\nPitch Range: 65–86\nNote Density: Moderate\nTempo: 120 BPM\nTime Signature: 2/4\nKey Signature: 2\nChords: None\n\nMeasure: 10\nInstruments: Flute\nPitch Range: 60–84\nNote Density: Moderate\nTempo: 120 BPM\nTime Signature: 2/4\nKey Signature: 2\nChords: None\n\nMeasure: 11\nInstruments: Flute\nPitch Range: 64–88\nNote Density: Moderate\nTempo: 144 BPM\nTime Signature: 2/4\nKey Signature: 3\nChords: None\n\nMeasure: 17\nInstruments: Flute\nPitch Range: 62–86\nNote Density: Moderate\nTempo: 144 BPM\nTime Signature: 2/4\nKey Signature: 3\nChords: None\n\nMeasure: 23\nInstruments: Flute\nPitch Range: 60–83\nNote Density: Moderate\nTempo: 144 BPM\nTime Signature: 2/4\nKey Signature: 3\nChords: None\n\nMeasure: 28\nInstruments: Flute\nPitch Range: 64–79\nNote Density: Moderate\nTempo: 144 BPM\nTime Signature: 2/4\nKey Signature: 3\nChords: None\n\nMeasure: 34\nInstruments: Flute\nPitch Range: 64–79\nNote Density: Moderate\nTempo: 144 BPM\nTime Signature: 2/4\nKey Signature: 3\nChords: None\n\nMeasure: 40\nInstruments: Flute\nPitch Range: 64–79\nNote Density: Low\nTempo: 144 BPM\nTime Signature: 2/4\nKey Signature: 3\nChords: None",
+    "total_measures": 40,
+    "experiment_type": "key_change",
+    "expected_changes": [
+      {
+        "measure": 11,
+        "attribute": "key_signature",
+        "from": "D major",
+        "to": "A major",
+        "from_accidentals": 2,
+        "to_accidentals": 3
+      },
+      {
+        "measure": 11,
+        "attribute": "tempo",
+        "from": 120,
+        "to": 144
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a relaxed jazz duet for piano and double bass with warm harmonies, with no pickup measure. Begin in Bb major, 4/4 time, at a quarter note = 96 BPM. At the start of measure 16, change the written key signature to Eb major and the tempo to a quarter note = 116 BPM. Establish the new tonal center and remain in Eb major at 116 BPM through measure 40. Measures 1–15 must stay in Bb major at 96 BPM. Keep the time signature at 4/4 throughout and make no other key or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 96,
+    "time_signature": "4/4",
+    "key_signature": "Bb major",
+    "instruments": "Piano, Contrabass",
+    "chords": "Before measure 16: Bb, Gm7, Ebmaj7, F7; from measure 16: Eb, Abmaj7, Fm7, Ebmaj7, Bb7, Eb",
+    "id": 5,
+    "openai_plan": "Total Measures: 40\nGenre: jazz\nInstruments: Piano, Contrabass\n\nMeasure: 1\nInstruments: Piano, Contrabass\nPitch Range: 28–76\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: -2\nChords: [2, 5, 10]\n\nMeasure: 5\nInstruments: Piano, Contrabass\nPitch Range: 31–79\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: -2\nChords: [2, 5, 7, 10]\n\nMeasure: 10\nInstruments: Piano, Contrabass\nPitch Range: 33–81\nNote Density: High\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: -2\nChords: [2, 3, 7, 10]\n\nMeasure: 15\nInstruments: Piano, Contrabass\nPitch Range: 28–79\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: -2\nChords: [0, 3, 5, 9]\n\nMeasure: 16\nInstruments: Piano, Contrabass\nPitch Range: 31–84\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [3, 7, 10]\n\nMeasure: 21\nInstruments: Piano, Contrabass\nPitch Range: 33–81\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [0, 3, 7, 8]\n\nMeasure: 26\nInstruments: Piano, Contrabass\nPitch Range: 28–79\nNote Density: High\nTempo: 116 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [0, 3, 5, 8]\n\nMeasure: 30\nInstruments: Piano, Contrabass\nPitch Range: 28–76\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [2, 3, 7, 10]\n\nMeasure: 35\nInstruments: Piano, Contrabass\nPitch Range: 28–76\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [2, 5, 8, 10]\n\nMeasure: 40\nInstruments: Piano, Contrabass\nPitch Range: 28–76\nNote Density: Low\nTempo: 116 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [3, 7, 10]",
+    "total_measures": 40,
+    "experiment_type": "key_change",
+    "expected_changes": [
+      {
+        "measure": 16,
+        "attribute": "key_signature",
+        "from": "Bb major",
+        "to": "Eb major",
+        "from_accidentals": -2,
+        "to_accidentals": -3
+      },
+      {
+        "measure": 16,
+        "attribute": "tempo",
+        "from": 96,
+        "to": 116
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of an introspective classical piano piece with gently arpeggiated accompaniment, with no pickup measure. Begin in A minor, 3/4 time, at a quarter note = 80 BPM. At the start of measure 15, change the written key signature to D minor and the tempo to a quarter note = 64 BPM. Establish the new tonal center and remain in D minor at 64 BPM through measure 40. Measures 1–14 must stay in A minor at 80 BPM. Keep the time signature at 3/4 throughout and make no other key or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 80,
+    "time_signature": "3/4",
+    "key_signature": "A minor",
+    "instruments": "Piano",
+    "chords": "Before measure 15: Am, Fmaj7, Dm7, Em7; from measure 15: Dm, Gm7, Em7b5, Bbmaj7, C7, Dm",
+    "id": 6,
+    "openai_plan": "Total Measures: 40\nGenre: classical piano\nInstruments: Piano\n\nMeasure: 1\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 4, 9]\n\nMeasure: 5\nInstruments: Piano\nPitch Range: 43–79\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 4, 5, 9]\n\nMeasure: 10\nInstruments: Piano\nPitch Range: 45–81\nNote Density: High\nTempo: 80 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 2, 5, 9]\n\nMeasure: 14\nInstruments: Piano\nPitch Range: 48–79\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [2, 4, 7, 11]\n\nMeasure: 15\nInstruments: Piano\nPitch Range: 45–84\nNote Density: Moderate\nTempo: 64 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: [2, 5, 9]\n\nMeasure: 20\nInstruments: Piano\nPitch Range: 43–81\nNote Density: Moderate\nTempo: 64 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: [2, 5, 7, 10]\n\nMeasure: 25\nInstruments: Piano\nPitch Range: 48–79\nNote Density: High\nTempo: 64 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: [2, 4, 7, 10]\n\nMeasure: 30\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 64 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: [2, 5, 9, 10]\n\nMeasure: 35\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 64 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: [0, 4, 7, 10]\n\nMeasure: 40\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Low\nTempo: 64 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: [2, 5, 9]",
+    "total_measures": 40,
+    "experiment_type": "key_change",
+    "expected_changes": [
+      {
+        "measure": 15,
+        "attribute": "key_signature",
+        "from": "A minor",
+        "to": "D minor",
+        "from_accidentals": 0,
+        "to_accidentals": -1
+      },
+      {
+        "measure": 15,
+        "attribute": "tempo",
+        "from": 80,
+        "to": 64
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a lyrical classical chamber piece for piano, violin, viola, and cello, with no pickup measure. Begin in E minor, 4/4 time, at a quarter note = 84 BPM. At the start of measure 19, change the written key signature to B minor and the tempo to a quarter note = 104 BPM. Establish the new tonal center and remain in B minor at 104 BPM through measure 40. Measures 1–18 must stay in E minor at 84 BPM. Keep the time signature at 4/4 throughout and make no other key or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 84,
+    "time_signature": "4/4",
+    "key_signature": "E minor",
+    "instruments": "Piano, Violin, Viola, Violoncello",
+    "chords": "Before measure 19: Em, Cmaj7, Am7, Bm7; from measure 19: Bm, Bm7, C#m7b5, Bm7, A7, Bm",
+    "id": 7,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Piano, Violin, Viola, Violoncello\n\nMeasure: 1\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 36–79\nNote Density: Moderate\nTempo: 84 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [4, 7, 11]\n\nMeasure: 6\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 40–83\nNote Density: Moderate\nTempo: 84 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 4, 7, 11]\n\nMeasure: 12\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 43–86\nNote Density: High\nTempo: 84 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 4, 7, 9]\n\nMeasure: 18\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 38–84\nNote Density: Moderate\nTempo: 84 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 6, 9, 11]\n\nMeasure: 19\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 40–88\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [2, 6, 11]\n\nMeasure: 23\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 36–86\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [2, 6, 9, 11]\n\nMeasure: 27\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 43–83\nNote Density: High\nTempo: 104 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [1, 4, 7, 11]\n\nMeasure: 32\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 36–79\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [2, 6, 9, 11]\n\nMeasure: 36\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 36–79\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [1, 4, 7, 9]\n\nMeasure: 40\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 36–79\nNote Density: Low\nTempo: 104 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [2, 6, 11]",
+    "total_measures": 40,
+    "experiment_type": "key_change",
+    "expected_changes": [
+      {
+        "measure": 19,
+        "attribute": "key_signature",
+        "from": "E minor",
+        "to": "B minor",
+        "from_accidentals": 1,
+        "to_accidentals": 2
+      },
+      {
+        "measure": 19,
+        "attribute": "tempo",
+        "from": 84,
+        "to": 104
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a shimmering classical solo harp piece with broken-chord accompaniment, with no pickup measure. Begin in Eb major, 4/4 time, at a quarter note = 76 BPM. At the start of measure 21, change the written key signature to Ab major and the tempo to a quarter note = 96 BPM. Establish the new tonal center and remain in Ab major at 96 BPM through measure 40. Measures 1–20 must stay in Eb major at 76 BPM. Keep the time signature at 4/4 throughout and make no other key or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 76,
+    "time_signature": "4/4",
+    "key_signature": "Eb major",
+    "instruments": "Harp",
+    "chords": "Before measure 21: Eb, Cm7, Abmaj7, Bb7; from measure 21: Ab, Dbmaj7, Bbm7, Abmaj7, Eb7, Ab",
+    "id": 8,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Harp\n\nMeasure: 1\nInstruments: Harp\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 76 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [3, 7, 10]\n\nMeasure: 7\nInstruments: Harp\nPitch Range: 40–79\nNote Density: Moderate\nTempo: 76 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [0, 3, 7, 10]\n\nMeasure: 14\nInstruments: Harp\nPitch Range: 43–83\nNote Density: High\nTempo: 76 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [0, 3, 7, 8]\n\nMeasure: 20\nInstruments: Harp\nPitch Range: 38–81\nNote Density: Moderate\nTempo: 76 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [2, 5, 8, 10]\n\nMeasure: 21\nInstruments: Harp\nPitch Range: 40–86\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: -4\nChords: [0, 3, 8]\n\nMeasure: 25\nInstruments: Harp\nPitch Range: 36–83\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: -4\nChords: [0, 1, 5, 8]\n\nMeasure: 29\nInstruments: Harp\nPitch Range: 43–81\nNote Density: High\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: -4\nChords: [1, 5, 8, 10]\n\nMeasure: 32\nInstruments: Harp\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: -4\nChords: [0, 3, 7, 8]\n\nMeasure: 36\nInstruments: Harp\nPitch Range: 40–79\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: -4\nChords: [1, 3, 7, 10]\n\nMeasure: 40\nInstruments: Harp\nPitch Range: 43–81\nNote Density: Low\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: -4\nChords: [0, 3, 8]",
+    "total_measures": 40,
+    "experiment_type": "key_change",
+    "expected_changes": [
+      {
+        "measure": 21,
+        "attribute": "key_signature",
+        "from": "Eb major",
+        "to": "Ab major",
+        "from_accidentals": -3,
+        "to_accidentals": -4
+      },
+      {
+        "measure": 21,
+        "attribute": "tempo",
+        "from": 76,
+        "to": 96
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a lilting folk piece for solo classical guitar using fingerpicked chords, with no pickup measure. Begin in A major, 3/4 time, at a quarter note = 96 BPM. At the start of measure 9, change the written key signature to E major and the tempo to a quarter note = 116 BPM. Establish the new tonal center and remain in E major at 116 BPM through measure 40. Measures 1–8 must stay in A major at 96 BPM. Keep the time signature at 3/4 throughout and make no other key or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 96,
+    "time_signature": "3/4",
+    "key_signature": "A major",
+    "instruments": "Classical Guitar",
+    "chords": "Before measure 9: A, F#m7, Dmaj7, E7; from measure 9: E, Emaj7, G#m7, Emaj7, B7, E",
+    "id": 9,
+    "openai_plan": "Total Measures: 40\nGenre: folk\nInstruments: Classical Guitar\n\nMeasure: 1\nInstruments: Classical Guitar\nPitch Range: 40–67\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 3/4\nKey Signature: 3\nChords: [1, 4, 9]\n\nMeasure: 3\nInstruments: Classical Guitar\nPitch Range: 43–71\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 3/4\nKey Signature: 3\nChords: [1, 4, 6, 9]\n\nMeasure: 6\nInstruments: Classical Guitar\nPitch Range: 45–74\nNote Density: High\nTempo: 96 BPM\nTime Signature: 3/4\nKey Signature: 3\nChords: [1, 2, 6, 9]\n\nMeasure: 8\nInstruments: Classical Guitar\nPitch Range: 40–71\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 3/4\nKey Signature: 3\nChords: [2, 4, 8, 11]\n\nMeasure: 9\nInstruments: Classical Guitar\nPitch Range: 43–76\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 4\nChords: [4, 8, 11]\n\nMeasure: 15\nInstruments: Classical Guitar\nPitch Range: 45–74\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 4\nChords: [3, 4, 8, 11]\n\nMeasure: 21\nInstruments: Classical Guitar\nPitch Range: 40–71\nNote Density: High\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 4\nChords: [3, 6, 8, 11]\n\nMeasure: 28\nInstruments: Classical Guitar\nPitch Range: 40–67\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 4\nChords: [3, 4, 8, 11]\n\nMeasure: 34\nInstruments: Classical Guitar\nPitch Range: 43–71\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 4\nChords: [3, 6, 9, 11]\n\nMeasure: 40\nInstruments: Classical Guitar\nPitch Range: 40–71\nNote Density: Low\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 4\nChords: [4, 8, 11]",
+    "total_measures": 40,
+    "experiment_type": "key_change",
+    "expected_changes": [
+      {
+        "measure": 9,
+        "attribute": "key_signature",
+        "from": "A major",
+        "to": "E major",
+        "from_accidentals": 3,
+        "to_accidentals": 4
+      },
+      {
+        "measure": 9,
+        "attribute": "tempo",
+        "from": 96,
+        "to": 116
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a solemn classical solo cello melody with a single melodic line and no double stops, with no pickup measure. Begin in D minor, 3/4 time, at a quarter note = 66 BPM. At the start of measure 23, change the written key signature to G minor and the tempo to a quarter note = 84 BPM. Establish the new tonal center and remain in G minor at 84 BPM through measure 40. Measures 1–22 must stay in D minor at 66 BPM. Keep the time signature at 3/4 throughout and make no other key or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 66,
+    "time_signature": "3/4",
+    "key_signature": "D minor",
+    "instruments": "Violoncello",
+    "chords": "None",
+    "id": 10,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Violoncello\n\nMeasure: 1\nInstruments: Violoncello\nPitch Range: 36–60\nNote Density: Moderate\nTempo: 66 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 7\nInstruments: Violoncello\nPitch Range: 40–64\nNote Density: Moderate\nTempo: 66 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 15\nInstruments: Violoncello\nPitch Range: 43–67\nNote Density: High\nTempo: 66 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 22\nInstruments: Violoncello\nPitch Range: 38–65\nNote Density: Moderate\nTempo: 66 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 23\nInstruments: Violoncello\nPitch Range: 40–69\nNote Density: Moderate\nTempo: 84 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None\n\nMeasure: 26\nInstruments: Violoncello\nPitch Range: 36–67\nNote Density: Moderate\nTempo: 84 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None\n\nMeasure: 30\nInstruments: Violoncello\nPitch Range: 43–64\nNote Density: High\nTempo: 84 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None\n\nMeasure: 33\nInstruments: Violoncello\nPitch Range: 36–60\nNote Density: Moderate\nTempo: 84 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None\n\nMeasure: 37\nInstruments: Violoncello\nPitch Range: 36–60\nNote Density: Moderate\nTempo: 84 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None\n\nMeasure: 40\nInstruments: Violoncello\nPitch Range: 36–60\nNote Density: Low\nTempo: 84 BPM\nTime Signature: 3/4\nKey Signature: -2\nChords: None",
+    "total_measures": 40,
+    "experiment_type": "key_change",
+    "expected_changes": [
+      {
+        "measure": 23,
+        "attribute": "key_signature",
+        "from": "D minor",
+        "to": "G minor",
+        "from_accidentals": -1,
+        "to_accidentals": -2
+      },
+      {
+        "measure": 23,
+        "attribute": "tempo",
+        "from": 66,
+        "to": 84
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a flowing classical piano miniature with a clear melodic theme, with no pickup measure. Begin in C major, 4/4 time, at a quarter note = 96 BPM. At the start of measure 16, explicitly change the written time signature from 4/4 to 3/4 and the tempo to a quarter note = 116 BPM. Keep 3/4 at 116 BPM through measure 40. Measures 1–15 must use 4/4 at 96 BPM. Keep the key signature and tonal center in C major throughout, with no modulation and no other meter or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 96,
+    "time_signature": "4/4",
+    "key_signature": "C major",
+    "instruments": "Piano",
+    "chords": "C, Am7, Fmaj7, G7, C, Fmaj7, Dm7, Em7, G7, C",
+    "id": 11,
+    "openai_plan": "Total Measures: 40\nGenre: classical piano\nInstruments: Piano\n\nMeasure: 1\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: 0\nChords: [0, 4, 7]\n\nMeasure: 5\nInstruments: Piano\nPitch Range: 43–79\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: 0\nChords: [0, 4, 7, 9]\n\nMeasure: 10\nInstruments: Piano\nPitch Range: 45–81\nNote Density: High\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: 0\nChords: [0, 4, 5, 9]\n\nMeasure: 15\nInstruments: Piano\nPitch Range: 48–79\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 4/4\nKey Signature: 0\nChords: [2, 5, 7, 11]\n\nMeasure: 16\nInstruments: Piano\nPitch Range: 45–84\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 4, 7]\n\nMeasure: 21\nInstruments: Piano\nPitch Range: 43–81\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 4, 5, 9]\n\nMeasure: 26\nInstruments: Piano\nPitch Range: 48–79\nNote Density: High\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 2, 5, 9]\n\nMeasure: 30\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [2, 4, 7, 11]\n\nMeasure: 35\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [2, 5, 7, 11]\n\nMeasure: 40\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Low\nTempo: 116 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 4, 7]",
+    "total_measures": 40,
+    "experiment_type": "time_signature_change",
+    "expected_changes": [
+      {
+        "measure": 16,
+        "attribute": "time_signature",
+        "from": "4/4",
+        "to": "3/4"
+      },
+      {
+        "measure": 16,
+        "attribute": "tempo",
+        "from": 96,
+        "to": 116
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a peaceful classical piano and cello duet, with no pickup measure. Begin in G major, 3/4 time, at a quarter note = 80 BPM. At the start of measure 13, explicitly change the written time signature from 3/4 to 4/4 and the tempo to a quarter note = 100 BPM. Keep 4/4 at 100 BPM through measure 40. Measures 1–12 must use 3/4 at 80 BPM. Keep the key signature and tonal center in G major throughout, with no modulation and no other meter or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 80,
+    "time_signature": "3/4",
+    "key_signature": "G major",
+    "instruments": "Piano, Violoncello",
+    "chords": "G, Em7, Cmaj7, D7, G, Cmaj7, Am7, Bm7, D7, G",
+    "id": 12,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Piano, Violoncello\n\nMeasure: 1\nInstruments: Piano, Violoncello\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 3/4\nKey Signature: 1\nChords: [2, 7, 11]\n\nMeasure: 4\nInstruments: Piano, Violoncello\nPitch Range: 40–79\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 3/4\nKey Signature: 1\nChords: [2, 4, 7, 11]\n\nMeasure: 8\nInstruments: Piano, Violoncello\nPitch Range: 43–81\nNote Density: High\nTempo: 80 BPM\nTime Signature: 3/4\nKey Signature: 1\nChords: [0, 4, 7, 11]\n\nMeasure: 12\nInstruments: Piano, Violoncello\nPitch Range: 38–79\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 3/4\nKey Signature: 1\nChords: [0, 2, 6, 9]\n\nMeasure: 13\nInstruments: Piano, Violoncello\nPitch Range: 40–84\nNote Density: Moderate\nTempo: 100 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 7, 11]\n\nMeasure: 18\nInstruments: Piano, Violoncello\nPitch Range: 36–81\nNote Density: Moderate\nTempo: 100 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 4, 7, 11]\n\nMeasure: 24\nInstruments: Piano, Violoncello\nPitch Range: 43–79\nNote Density: High\nTempo: 100 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 4, 7, 9]\n\nMeasure: 29\nInstruments: Piano, Violoncello\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 100 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 6, 9, 11]\n\nMeasure: 35\nInstruments: Piano, Violoncello\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 100 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 2, 6, 9]\n\nMeasure: 40\nInstruments: Piano, Violoncello\nPitch Range: 36–76\nNote Density: Low\nTempo: 100 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [2, 7, 11]",
+    "total_measures": 40,
+    "experiment_type": "time_signature_change",
+    "expected_changes": [
+      {
+        "measure": 13,
+        "attribute": "time_signature",
+        "from": "3/4",
+        "to": "4/4"
+      },
+      {
+        "measure": 13,
+        "attribute": "tempo",
+        "from": 80,
+        "to": 100
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a lively classical solo violin etude with a single melodic line and no double stops, with no pickup measure. Begin in D major, 2/4 time, at a quarter note = 112 BPM. At the start of measure 11, explicitly change the written time signature from 2/4 to 3/4 and the tempo to a quarter note = 92 BPM. Keep 3/4 at 92 BPM through measure 40. Measures 1–10 must use 2/4 at 112 BPM. Keep the key signature and tonal center in D major throughout, with no modulation and no other meter or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 112,
+    "time_signature": "2/4",
+    "key_signature": "D major",
+    "instruments": "Violin",
+    "chords": "None",
+    "id": 13,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Violin\n\nMeasure: 1\nInstruments: Violin\nPitch Range: 60–79\nNote Density: Moderate\nTempo: 112 BPM\nTime Signature: 2/4\nKey Signature: 2\nChords: None\n\nMeasure: 3\nInstruments: Violin\nPitch Range: 62–83\nNote Density: Moderate\nTempo: 112 BPM\nTime Signature: 2/4\nKey Signature: 2\nChords: None\n\nMeasure: 7\nInstruments: Violin\nPitch Range: 64–86\nNote Density: Moderate\nTempo: 112 BPM\nTime Signature: 2/4\nKey Signature: 2\nChords: None\n\nMeasure: 10\nInstruments: Violin\nPitch Range: 60–84\nNote Density: Moderate\nTempo: 112 BPM\nTime Signature: 2/4\nKey Signature: 2\nChords: None\n\nMeasure: 11\nInstruments: Violin\nPitch Range: 62–88\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: None\n\nMeasure: 17\nInstruments: Violin\nPitch Range: 64–86\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: None\n\nMeasure: 23\nInstruments: Violin\nPitch Range: 60–83\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: None\n\nMeasure: 28\nInstruments: Violin\nPitch Range: 60–79\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: None\n\nMeasure: 34\nInstruments: Violin\nPitch Range: 60–79\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: None\n\nMeasure: 40\nInstruments: Violin\nPitch Range: 60–79\nNote Density: Low\nTempo: 92 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: None",
+    "total_measures": 40,
+    "experiment_type": "time_signature_change",
+    "expected_changes": [
+      {
+        "measure": 11,
+        "attribute": "time_signature",
+        "from": "2/4",
+        "to": "3/4"
+      },
+      {
+        "measure": 11,
+        "attribute": "tempo",
+        "from": 112,
+        "to": 92
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a graceful classical solo flute melody with a single melodic line, with no pickup measure. Begin in F major, 3/4 time, at a quarter note = 104 BPM. At the start of measure 17, explicitly change the written time signature from 3/4 to 2/4 and the tempo to a quarter note = 124 BPM. Keep 2/4 at 124 BPM through measure 40. Measures 1–16 must use 3/4 at 104 BPM. Keep the key signature and tonal center in F major throughout, with no modulation and no other meter or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 104,
+    "time_signature": "3/4",
+    "key_signature": "F major",
+    "instruments": "Flute",
+    "chords": "None",
+    "id": 14,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Flute\n\nMeasure: 1\nInstruments: Flute\nPitch Range: 64–79\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 5\nInstruments: Flute\nPitch Range: 62–83\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 11\nInstruments: Flute\nPitch Range: 65–86\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 16\nInstruments: Flute\nPitch Range: 60–84\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 3/4\nKey Signature: -1\nChords: None\n\nMeasure: 17\nInstruments: Flute\nPitch Range: 64–88\nNote Density: Moderate\nTempo: 124 BPM\nTime Signature: 2/4\nKey Signature: -1\nChords: None\n\nMeasure: 22\nInstruments: Flute\nPitch Range: 62–86\nNote Density: Moderate\nTempo: 124 BPM\nTime Signature: 2/4\nKey Signature: -1\nChords: None\n\nMeasure: 26\nInstruments: Flute\nPitch Range: 60–83\nNote Density: Moderate\nTempo: 124 BPM\nTime Signature: 2/4\nKey Signature: -1\nChords: None\n\nMeasure: 31\nInstruments: Flute\nPitch Range: 64–79\nNote Density: Moderate\nTempo: 124 BPM\nTime Signature: 2/4\nKey Signature: -1\nChords: None\n\nMeasure: 35\nInstruments: Flute\nPitch Range: 64–79\nNote Density: Moderate\nTempo: 124 BPM\nTime Signature: 2/4\nKey Signature: -1\nChords: None\n\nMeasure: 40\nInstruments: Flute\nPitch Range: 64–79\nNote Density: Low\nTempo: 124 BPM\nTime Signature: 2/4\nKey Signature: -1\nChords: None",
+    "total_measures": 40,
+    "experiment_type": "time_signature_change",
+    "expected_changes": [
+      {
+        "measure": 17,
+        "attribute": "time_signature",
+        "from": "3/4",
+        "to": "2/4"
+      },
+      {
+        "measure": 17,
+        "attribute": "tempo",
+        "from": 104,
+        "to": 124
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a playful solo jazz piano piece with syncopated chordal accompaniment, with no pickup measure. Begin in Bb major, 4/4 time, at a quarter note = 120 BPM. At the start of measure 9, explicitly change the written time signature from 4/4 to 2/4 and the tempo to a quarter note = 96 BPM. Keep 2/4 at 96 BPM through measure 40. Measures 1–8 must use 4/4 at 120 BPM. Keep the key signature and tonal center in Bb major throughout, with no modulation and no other meter or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 120,
+    "time_signature": "4/4",
+    "key_signature": "Bb major",
+    "instruments": "Piano",
+    "chords": "Bb, Gm7, Ebmaj7, F7, Bb, Ebmaj7, Cm7, Dm7, F7, Bb",
+    "id": 15,
+    "openai_plan": "Total Measures: 40\nGenre: jazz\nInstruments: Piano\n\nMeasure: 1\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 120 BPM\nTime Signature: 4/4\nKey Signature: -2\nChords: [2, 5, 10]\n\nMeasure: 3\nInstruments: Piano\nPitch Range: 43–79\nNote Density: Moderate\nTempo: 120 BPM\nTime Signature: 4/4\nKey Signature: -2\nChords: [2, 5, 7, 10]\n\nMeasure: 6\nInstruments: Piano\nPitch Range: 45–81\nNote Density: Moderate\nTempo: 120 BPM\nTime Signature: 4/4\nKey Signature: -2\nChords: [2, 3, 7, 10]\n\nMeasure: 8\nInstruments: Piano\nPitch Range: 48–79\nNote Density: Moderate\nTempo: 120 BPM\nTime Signature: 4/4\nKey Signature: -2\nChords: [0, 3, 5, 9]\n\nMeasure: 9\nInstruments: Piano\nPitch Range: 45–84\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 2/4\nKey Signature: -2\nChords: [2, 5, 10]\n\nMeasure: 15\nInstruments: Piano\nPitch Range: 43–81\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 2/4\nKey Signature: -2\nChords: [2, 3, 7, 10]\n\nMeasure: 21\nInstruments: Piano\nPitch Range: 48–79\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 2/4\nKey Signature: -2\nChords: [0, 3, 7, 10]\n\nMeasure: 28\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 2/4\nKey Signature: -2\nChords: [0, 2, 5, 9]\n\nMeasure: 34\nInstruments: Piano\nPitch Range: 43–79\nNote Density: Moderate\nTempo: 96 BPM\nTime Signature: 2/4\nKey Signature: -2\nChords: [0, 3, 5, 9]\n\nMeasure: 40\nInstruments: Piano\nPitch Range: 48–79\nNote Density: Low\nTempo: 96 BPM\nTime Signature: 2/4\nKey Signature: -2\nChords: [2, 5, 10]",
+    "total_measures": 40,
+    "experiment_type": "time_signature_change",
+    "expected_changes": [
+      {
+        "measure": 9,
+        "attribute": "time_signature",
+        "from": "4/4",
+        "to": "2/4"
+      },
+      {
+        "measure": 9,
+        "attribute": "tempo",
+        "from": 120,
+        "to": 96
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a reflective folk piece for solo classical guitar using fingerpicked chords, with no pickup measure. Begin in A minor, 2/4 time, at a quarter note = 84 BPM. At the start of measure 16, explicitly change the written time signature from 2/4 to 3/4 and the tempo to a quarter note = 104 BPM. Keep 3/4 at 104 BPM through measure 40. Measures 1–15 must use 2/4 at 84 BPM. Keep the key signature and tonal center in A minor throughout, with no modulation and no other meter or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 84,
+    "time_signature": "2/4",
+    "key_signature": "A minor",
+    "instruments": "Classical Guitar",
+    "chords": "Am, Fmaj7, Dm7, Em7, Am, Dm7, Bm7b5, Fmaj7, G7, Am",
+    "id": 16,
+    "openai_plan": "Total Measures: 40\nGenre: folk\nInstruments: Classical Guitar\n\nMeasure: 1\nInstruments: Classical Guitar\nPitch Range: 40–67\nNote Density: Moderate\nTempo: 84 BPM\nTime Signature: 2/4\nKey Signature: 0\nChords: [0, 4, 9]\n\nMeasure: 5\nInstruments: Classical Guitar\nPitch Range: 43–71\nNote Density: Moderate\nTempo: 84 BPM\nTime Signature: 2/4\nKey Signature: 0\nChords: [0, 4, 5, 9]\n\nMeasure: 10\nInstruments: Classical Guitar\nPitch Range: 45–74\nNote Density: High\nTempo: 84 BPM\nTime Signature: 2/4\nKey Signature: 0\nChords: [0, 2, 5, 9]\n\nMeasure: 15\nInstruments: Classical Guitar\nPitch Range: 40–71\nNote Density: Moderate\nTempo: 84 BPM\nTime Signature: 2/4\nKey Signature: 0\nChords: [2, 4, 7, 11]\n\nMeasure: 16\nInstruments: Classical Guitar\nPitch Range: 43–76\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 4, 9]\n\nMeasure: 21\nInstruments: Classical Guitar\nPitch Range: 45–74\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 2, 5, 9]\n\nMeasure: 26\nInstruments: Classical Guitar\nPitch Range: 40–71\nNote Density: High\nTempo: 104 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [2, 5, 9, 11]\n\nMeasure: 30\nInstruments: Classical Guitar\nPitch Range: 40–67\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 4, 5, 9]\n\nMeasure: 35\nInstruments: Classical Guitar\nPitch Range: 40–67\nNote Density: Moderate\nTempo: 104 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [2, 5, 7, 11]\n\nMeasure: 40\nInstruments: Classical Guitar\nPitch Range: 40–67\nNote Density: Low\nTempo: 104 BPM\nTime Signature: 3/4\nKey Signature: 0\nChords: [0, 4, 9]",
+    "total_measures": 40,
+    "experiment_type": "time_signature_change",
+    "expected_changes": [
+      {
+        "measure": 16,
+        "attribute": "time_signature",
+        "from": "2/4",
+        "to": "3/4"
+      },
+      {
+        "measure": 16,
+        "attribute": "tempo",
+        "from": 84,
+        "to": 104
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a gentle classical solo harp piece with flowing arpeggios, with no pickup measure. Begin in Eb major, 3/4 time, at a quarter note = 72 BPM. At the start of measure 19, explicitly change the written time signature from 3/4 to 4/4 and the tempo to a quarter note = 92 BPM. Keep 4/4 at 92 BPM through measure 40. Measures 1–18 must use 3/4 at 72 BPM. Keep the key signature and tonal center in Eb major throughout, with no modulation and no other meter or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 72,
+    "time_signature": "3/4",
+    "key_signature": "Eb major",
+    "instruments": "Harp",
+    "chords": "Eb, Cm7, Abmaj7, Bb7, Eb, Abmaj7, Fm7, Gm7, Bb7, Eb",
+    "id": 17,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Harp\n\nMeasure: 1\nInstruments: Harp\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 72 BPM\nTime Signature: 3/4\nKey Signature: -3\nChords: [3, 7, 10]\n\nMeasure: 6\nInstruments: Harp\nPitch Range: 40–79\nNote Density: Moderate\nTempo: 72 BPM\nTime Signature: 3/4\nKey Signature: -3\nChords: [0, 3, 7, 10]\n\nMeasure: 12\nInstruments: Harp\nPitch Range: 43–83\nNote Density: High\nTempo: 72 BPM\nTime Signature: 3/4\nKey Signature: -3\nChords: [0, 3, 7, 8]\n\nMeasure: 18\nInstruments: Harp\nPitch Range: 38–81\nNote Density: Moderate\nTempo: 72 BPM\nTime Signature: 3/4\nKey Signature: -3\nChords: [2, 5, 8, 10]\n\nMeasure: 19\nInstruments: Harp\nPitch Range: 40–86\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [3, 7, 10]\n\nMeasure: 23\nInstruments: Harp\nPitch Range: 36–83\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [0, 3, 7, 8]\n\nMeasure: 27\nInstruments: Harp\nPitch Range: 43–81\nNote Density: High\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [0, 3, 5, 8]\n\nMeasure: 32\nInstruments: Harp\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [2, 5, 7, 10]\n\nMeasure: 36\nInstruments: Harp\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [2, 5, 8, 10]\n\nMeasure: 40\nInstruments: Harp\nPitch Range: 36–76\nNote Density: Low\nTempo: 92 BPM\nTime Signature: 4/4\nKey Signature: -3\nChords: [3, 7, 10]",
+    "total_measures": 40,
+    "experiment_type": "time_signature_change",
+    "expected_changes": [
+      {
+        "measure": 19,
+        "attribute": "time_signature",
+        "from": "3/4",
+        "to": "4/4"
+      },
+      {
+        "measure": 19,
+        "attribute": "tempo",
+        "from": 72,
+        "to": 92
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a buoyant folk duet for violin and piano, with no pickup measure. Begin in G major, 3/4 time, at a quarter note = 100 BPM. At the start of measure 15, explicitly change the written time signature from 3/4 to 2/4 and the tempo to a quarter note = 80 BPM. Keep 2/4 at 80 BPM through measure 40. Measures 1–14 must use 3/4 at 100 BPM. Keep the key signature and tonal center in G major throughout, with no modulation and no other meter or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 100,
+    "time_signature": "3/4",
+    "key_signature": "G major",
+    "instruments": "Violin, Piano",
+    "chords": "G, Em7, Cmaj7, D7, G, Cmaj7, Am7, Bm7, D7, G",
+    "id": 18,
+    "openai_plan": "Total Measures: 40\nGenre: folk\nInstruments: Violin, Piano\n\nMeasure: 1\nInstruments: Violin, Piano\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 100 BPM\nTime Signature: 3/4\nKey Signature: 1\nChords: [2, 7, 11]\n\nMeasure: 5\nInstruments: Violin, Piano\nPitch Range: 40–79\nNote Density: Moderate\nTempo: 100 BPM\nTime Signature: 3/4\nKey Signature: 1\nChords: [2, 4, 7, 11]\n\nMeasure: 10\nInstruments: Violin, Piano\nPitch Range: 43–81\nNote Density: Moderate\nTempo: 100 BPM\nTime Signature: 3/4\nKey Signature: 1\nChords: [0, 4, 7, 11]\n\nMeasure: 14\nInstruments: Violin, Piano\nPitch Range: 38–79\nNote Density: Moderate\nTempo: 100 BPM\nTime Signature: 3/4\nKey Signature: 1\nChords: [0, 2, 6, 9]\n\nMeasure: 15\nInstruments: Violin, Piano\nPitch Range: 40–84\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 2/4\nKey Signature: 1\nChords: [2, 7, 11]\n\nMeasure: 20\nInstruments: Violin, Piano\nPitch Range: 36–81\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 2/4\nKey Signature: 1\nChords: [0, 4, 7, 11]\n\nMeasure: 25\nInstruments: Violin, Piano\nPitch Range: 43–79\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 2/4\nKey Signature: 1\nChords: [0, 4, 7, 9]\n\nMeasure: 30\nInstruments: Violin, Piano\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 2/4\nKey Signature: 1\nChords: [2, 6, 9, 11]\n\nMeasure: 35\nInstruments: Violin, Piano\nPitch Range: 36–76\nNote Density: Moderate\nTempo: 80 BPM\nTime Signature: 2/4\nKey Signature: 1\nChords: [0, 2, 6, 9]\n\nMeasure: 40\nInstruments: Violin, Piano\nPitch Range: 36–76\nNote Density: Low\nTempo: 80 BPM\nTime Signature: 2/4\nKey Signature: 1\nChords: [2, 7, 11]",
+    "total_measures": 40,
+    "experiment_type": "time_signature_change",
+    "expected_changes": [
+      {
+        "measure": 15,
+        "attribute": "time_signature",
+        "from": "3/4",
+        "to": "2/4"
+      },
+      {
+        "measure": 15,
+        "attribute": "tempo",
+        "from": 100,
+        "to": 80
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of an uplifting solo pop piano piece with melody and chordal accompaniment, with no pickup measure. Begin in D major, 4/4 time, at a quarter note = 108 BPM. At the start of measure 21, explicitly change the written time signature from 4/4 to 3/4 and the tempo to a quarter note = 128 BPM. Keep 3/4 at 128 BPM through measure 40. Measures 1–20 must use 4/4 at 108 BPM. Keep the key signature and tonal center in D major throughout, with no modulation and no other meter or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 108,
+    "time_signature": "4/4",
+    "key_signature": "D major",
+    "instruments": "Piano",
+    "chords": "D, Bm7, Gmaj7, A7, D, Gmaj7, Em7, F#m7, A7, D",
+    "id": 19,
+    "openai_plan": "Total Measures: 40\nGenre: pop\nInstruments: Piano\n\nMeasure: 1\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [2, 6, 9]\n\nMeasure: 7\nInstruments: Piano\nPitch Range: 43–79\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [2, 6, 9, 11]\n\nMeasure: 14\nInstruments: Piano\nPitch Range: 45–81\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [2, 6, 7, 11]\n\nMeasure: 20\nInstruments: Piano\nPitch Range: 48–79\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 2\nChords: [1, 4, 7, 9]\n\nMeasure: 21\nInstruments: Piano\nPitch Range: 45–84\nNote Density: Moderate\nTempo: 128 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: [2, 6, 9]\n\nMeasure: 25\nInstruments: Piano\nPitch Range: 43–81\nNote Density: Moderate\nTempo: 128 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: [2, 6, 7, 11]\n\nMeasure: 29\nInstruments: Piano\nPitch Range: 48–79\nNote Density: Moderate\nTempo: 128 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: [2, 4, 7, 11]\n\nMeasure: 32\nInstruments: Piano\nPitch Range: 48–76\nNote Density: Moderate\nTempo: 128 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: [1, 4, 6, 9]\n\nMeasure: 36\nInstruments: Piano\nPitch Range: 43–79\nNote Density: Moderate\nTempo: 128 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: [1, 4, 7, 9]\n\nMeasure: 40\nInstruments: Piano\nPitch Range: 48–79\nNote Density: Low\nTempo: 128 BPM\nTime Signature: 3/4\nKey Signature: 2\nChords: [2, 6, 9]",
+    "total_measures": 40,
+    "experiment_type": "time_signature_change",
+    "expected_changes": [
+      {
+        "measure": 21,
+        "attribute": "time_signature",
+        "from": "4/4",
+        "to": "3/4"
+      },
+      {
+        "measure": 21,
+        "attribute": "tempo",
+        "from": 108,
+        "to": 128
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  },
+  {
+    "prompt": "Write exactly 40 measures of a thoughtful classical chamber piece for piano, violin, viola, and cello, with no pickup measure. Begin in E minor, 2/4 time, at a quarter note = 88 BPM. At the start of measure 23, explicitly change the written time signature from 2/4 to 4/4 and the tempo to a quarter note = 108 BPM. Keep 4/4 at 108 BPM through measure 40. Measures 1–22 must use 2/4 at 88 BPM. Keep the key signature and tonal center in E minor throughout, with no modulation and no other meter or tempo changes. Use the same instrumentation throughout.",
+    "tempo": 88,
+    "time_signature": "2/4",
+    "key_signature": "E minor",
+    "instruments": "Piano, Violin, Viola, Violoncello",
+    "chords": "Em, Cmaj7, Am7, Bm7, Em, Am7, F#m7b5, Cmaj7, D7, Em",
+    "id": 20,
+    "openai_plan": "Total Measures: 40\nGenre: classical\nInstruments: Piano, Violin, Viola, Violoncello\n\nMeasure: 1\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 36–79\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 2/4\nKey Signature: 1\nChords: [4, 7, 11]\n\nMeasure: 7\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 40–83\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 2/4\nKey Signature: 1\nChords: [0, 4, 7, 11]\n\nMeasure: 15\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 43–86\nNote Density: High\nTempo: 88 BPM\nTime Signature: 2/4\nKey Signature: 1\nChords: [0, 4, 7, 9]\n\nMeasure: 22\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 38–84\nNote Density: Moderate\nTempo: 88 BPM\nTime Signature: 2/4\nKey Signature: 1\nChords: [2, 6, 9, 11]\n\nMeasure: 23\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 40–88\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [4, 7, 11]\n\nMeasure: 26\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 36–86\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 4, 7, 9]\n\nMeasure: 30\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 43–83\nNote Density: High\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 4, 6, 9]\n\nMeasure: 33\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 36–79\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 4, 7, 11]\n\nMeasure: 37\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 36–79\nNote Density: Moderate\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [0, 2, 6, 9]\n\nMeasure: 40\nInstruments: Piano, Violin, Viola, Violoncello\nPitch Range: 36–79\nNote Density: Low\nTempo: 108 BPM\nTime Signature: 4/4\nKey Signature: 1\nChords: [4, 7, 11]",
+    "total_measures": 40,
+    "experiment_type": "time_signature_change",
+    "expected_changes": [
+      {
+        "measure": 23,
+        "attribute": "time_signature",
+        "from": "2/4",
+        "to": "4/4"
+      },
+      {
+        "measure": 23,
+        "attribute": "tempo",
+        "from": 88,
+        "to": 108
+      }
+    ],
+    "evaluation_tolerance_bars": 3
+  }
+]

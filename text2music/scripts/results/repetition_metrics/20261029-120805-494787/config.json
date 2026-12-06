@@ -1,0 +1,29 @@
+{
+  "inputs": {
+    "text2score_gpt_full": "/gpfs/scratch/acw769/text2score/text2score_gpt_full",
+    "text2score_gpt": "/gpfs/scratch/acw769/text2score/text2score_gpt",
+    "notagen": "/gpfs/scratch/acw769/text2score/notagen/output",
+    "ground_truth": "/gpfs/scratch/acw769/ABC_Dataset_Cosiatec"
+  },
+  "created_at": "2026-10-29T12:08:05.495883+00:00",
+  "steps_per_quarter": 24,
+  "max_bars": null,
+  "score_units": "0-1 in CSV/JSON; percentages in summary.txt; higher = more repetition/similarity",
+  "repetition": "(non-silent windows - distinct patterns) / non-silent windows; N>=2",
+  "window_lengths_bars": [
+    1,
+    2,
+    4
+  ],
+  "window_stride_bars": 1,
+  "pattern": "absolute pitch, onset, duration, attack/continuation; nearest-grid quantization",
+  "silence": "exclude wholly silent windows, retain internal rests; sustained notes are sounding",
+  "jaccard": "mean adjacent-bar onset intersection/union; omit both-onset-empty pairs",
+  "bar_policy": "complete bars from tick zero; reset at meter changes; no crossing changes",
+  "initial_meter_if_missing": "4/4 (flagged)",
+  "track_policy": "separate MIDI track/channel; all channels, including percussion",
+  "duration_policy": "FIFO note-on/off pairing; ignore sustain pedal; unclosed notes are errors",
+  "file_repetition_aggregation": "equal mean of eligible track/channel rates",
+  "dataset_aggregation": "equal mean of eligible files, separately per metric; pooled ground truth",
+  "length_caveat": "full-piece duplicate rates depend on length; --max-bars caps but does not pad short files"
+}

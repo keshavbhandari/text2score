@@ -1,0 +1,22 @@
+=== GLOBAL OBJECTIVE EVALUATION SUMMARY ===
+Total Pieces Processed: 225
+-------------------------------------------------------
+Metric                              | Mean Score (%)
+-------------------------------------------------------
+overall_score                       |        99.05%
+total_playability                   |        99.59%
+total_readability                   |        98.51%
+pitch_range                         |        99.51%
+monophonic_correctness              |        99.69%
+pitch_span                          |        99.89%
+rhythmic_overlap                    |        99.92%
+instrument_utilization              |        20.36%
+instrument_note_density_span        |        18.83%
+rhythmic_complexity                 |        98.51%
+micro_rhythmic_jitter               |        99.38%
+accidental_consistency              |        98.64%
+enharmonic_directionality           |        99.72%
+tempo_match                         |         3.56%
+key_match                           |        13.33%
+time_sig_match                      |        31.11%
+-------------------------------------------------------

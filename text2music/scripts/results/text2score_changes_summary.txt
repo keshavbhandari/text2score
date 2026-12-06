@@ -1,0 +1,46 @@
+Text2Score changes evaluation
+Timing tolerance: +/-3 written bars
+
+Metric                               Key group       Meter group     Overall       
+-------------------------------------------------------------------------------------
+Opening key signature                9/10 (90%)      10/10 (100%)    19/20 (95%)   
+Opening time signature               10/10 (100%)    10/10 (100%)    20/20 (100%)  
+Starting tempo                       9/10 (90%)      10/10 (100%)    19/20 (95%)   
+Requested key/meter change present   4/10 (40%)      6/10 (60%)      10/20 (50%)   
+Key/meter change within +/-3 bars    1/10 (10%)      3/10 (30%)      4/20 (20%)    
+Tempo change present                 2/10 (20%)      5/10 (50%)      7/20 (35%)    
+Tempo change within +/-3 bars        0/10 (0%)       2/10 (20%)      2/20 (10%)    
+Length = 40 written bars             10/10 (100%)    10/10 (100%)    20/20 (100%)  
+
+ID  Type   OpenK OpenM OpenT Want  Change bars  +/-3   Bars  Tempo bars  Tempo +/-3
+ 1  Key    YES   YES   YES     16  23           NO       40  23          NO
+ 2  Key    YES   YES   YES     13  17           NO       40  -           NO
+ 3  Key    YES   YES   YES     17  -            NO       40  -           NO
+ 4  Key    YES   YES   YES     11  -            NO       40  -           NO
+ 5  Key    YES   YES   YES     16  -            NO       40  -           NO
+ 6  Key    YES   YES   YES     15  17           YES      40  -           NO
+ 7  Key    YES   YES   YES     19  25           NO       40  25          NO
+ 8  Key    NO    YES   YES     21  -            NO       40  -           NO
+ 9  Key    YES   YES   YES      9  -            NO       40  -           NO
+10  Key    YES   YES   NO      23  -            NO       40  -           NO
+11  Meter  YES   YES   YES     16  -            NO       40  39          NO
+12  Meter  YES   YES   YES     13  -            NO       40  -           NO
+13  Meter  YES   YES   YES     11  -            NO       40  -           NO
+14  Meter  YES   YES   YES     17  5,29         NO       40  -           NO
+15  Meter  YES   YES   YES      9  9            YES      40  33          NO
+16  Meter  YES   YES   YES     16  17           YES      40  17          YES
+17  Meter  YES   YES   YES     19  33           NO       40  -           NO
+18  Meter  YES   YES   YES     15  17           YES      40  17          YES
+19  Meter  YES   YES   YES     21  -            NO       40  17          NO
+20  Meter  YES   YES   YES     23  8,38         NO       40  -           NO
+
+Opening key/meter accuracy requires all applicable voices to match the requested opening.
+Starting tempo uses explicit opening Q marks, or the inherited header Q if none are given.
+Tempo accuracy requires exact quarter-note BPM after beat-unit normalization; missing Q fails.
+Keys use written accidental counts, not inferred tonal center or major/minor mode.
+A change requires a source-to-target transition; starting at the target or repeating
+an unchanged field does not count. Timing measures onset. Reversions are not penalized.
+Bars include partial openings; repeats are not unfolded. Tempo uses quarter-note BPM.
+Prompts: /data/home/acw769/text2score/text2music/artifacts/prompts/prompts_with_changes.json
+Prompt SHA-256: f0d7800742db8824b9babf9b8b774a812de715c12f3534ed60de39d80d5327a5
+Outputs: /gpfs/scratch/acw769/text2score/text2score_changes

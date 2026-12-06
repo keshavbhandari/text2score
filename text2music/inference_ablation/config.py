@@ -1,8 +1,9 @@
 import os
 
 # --- Weights Download Logic ---
-WEIGHTS_DIR = '/data/scratch/acw769/text2score/artifacts/'
+WEIGHTS_DIR = '/gpfs/scratch/acw769/text2score/artifacts/'
 WEIGHTS_FILENAME = 'weights_notagen_finetune_p_size_16_p_length_2048_p_layers_20_c_layers_6_h_size_768_lr_0.0001_batch_16.pth'
+# WEIGHTS_FILENAME = 'weights_notagen_pretrain_p_size_16_p_length_2048_p_layers_20_c_layers_6_h_size_768_lr_0.0001_batch_16.pth'
 INFERENCE_WEIGHTS_PATH = os.path.join(WEIGHTS_DIR, WEIGHTS_FILENAME)
 
 # --- Configurations for inference ---

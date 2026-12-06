@@ -1,0 +1,92 @@
+Pitch/rhythm repetition and onset Jaccard similarity
+
+Higher = more exact repeated patterns / greater onset overlap; not a quality score.
+Repetition = duplicate non-silent windows / eligible windows (at least 2).
+Jaccard = shared onset positions / union; both-onset-empty pairs excluded.
+Repetition and track Jaccard: average tracks per file, then files per dataset.
+Combined Jaccard: merge all tracks' onsets before scoring each file.
+Grid: 24 steps/quarter. Bar cap: none (full pieces).
+Only complete bars; windows/pairs never cross meter changes.
+Full-piece repetition depends on length; a cap still retains shorter pieces.
+Counts below are the eligible MIDI files for EACH metric.
+
+text2score_gpt_full (pooled)
+  Pitch/rhythm repetition, 1 bar: 51.48% (eligible files=214)
+  Pitch/rhythm repetition, 2 bars: 38.98% (eligible files=214)
+  Pitch/rhythm repetition, 4 bars: 26.46% (eligible files=214)
+  Onset Jaccard, combined tracks: 82.51% (eligible files=214)
+  Onset Jaccard, mean track: 69.99% (eligible files=214)
+  Samples=238; MIDI=227; valid=214; missing=11; skipped=1; errors=12
+
+text2score_gpt (pooled)
+  Pitch/rhythm repetition, 1 bar: 39.65% (eligible files=217)
+  Pitch/rhythm repetition, 2 bars: 28.35% (eligible files=217)
+  Pitch/rhythm repetition, 4 bars: 18.78% (eligible files=217)
+  Onset Jaccard, combined tracks: 78.86% (eligible files=217)
+  Onset Jaccard, mean track: 69.57% (eligible files=217)
+  Samples=238; MIDI=235; valid=217; missing=3; skipped=0; errors=18
+
+notagen (pooled)
+  Pitch/rhythm repetition, 1 bar: 49.52% (eligible files=227)
+  Pitch/rhythm repetition, 2 bars: 37.78% (eligible files=227)
+  Pitch/rhythm repetition, 4 bars: 27.67% (eligible files=227)
+  Onset Jaccard, combined tracks: 79.04% (eligible files=227)
+  Onset Jaccard, mean track: 66.64% (eligible files=227)
+  Samples=238; MIDI=238; valid=227; missing=0; skipped=0; errors=11
+
+ground_truth (pooled)
+  Pitch/rhythm repetition, 1 bar: 36.62% (eligible files=66)
+  Pitch/rhythm repetition, 2 bars: 26.82% (eligible files=66)
+  Pitch/rhythm repetition, 4 bars: 19.01% (eligible files=65)
+  Onset Jaccard, combined tracks: 71.12% (eligible files=66)
+  Onset Jaccard, mean track: 58.90% (eligible files=66)
+  Samples=120; MIDI=120; valid=66; missing=0; skipped=0; errors=54
+
+ground_truth/ABC_Notation_Dataset_MXL_abci
+  Pitch/rhythm repetition, 1 bar: 43.84% (eligible files=16)
+  Pitch/rhythm repetition, 2 bars: 34.91% (eligible files=16)
+  Pitch/rhythm repetition, 4 bars: 23.16% (eligible files=16)
+  Onset Jaccard, combined tracks: 67.24% (eligible files=16)
+  Onset Jaccard, mean track: 66.83% (eligible files=16)
+  Samples=20; MIDI=20; valid=16; missing=0; skipped=0; errors=4
+
+ground_truth/ASAP_MXL_abci
+  Pitch/rhythm repetition, 1 bar: 21.22% (eligible files=11)
+  Pitch/rhythm repetition, 2 bars: 15.87% (eligible files=11)
+  Pitch/rhythm repetition, 4 bars: 11.71% (eligible files=11)
+  Onset Jaccard, combined tracks: 82.80% (eligible files=11)
+  Onset Jaccard, mean track: 59.94% (eligible files=11)
+  Samples=20; MIDI=20; valid=11; missing=0; skipped=0; errors=9
+
+ground_truth/MS3_MXL_abci
+  Pitch/rhythm repetition, 1 bar: 31.64% (eligible files=5)
+  Pitch/rhythm repetition, 2 bars: 24.81% (eligible files=5)
+  Pitch/rhythm repetition, 4 bars: 20.82% (eligible files=5)
+  Onset Jaccard, combined tracks: 82.74% (eligible files=5)
+  Onset Jaccard, mean track: 58.27% (eligible files=5)
+  Samples=20; MIDI=20; valid=5; missing=0; skipped=0; errors=15
+
+ground_truth/PDMX_MXL_abci
+  Pitch/rhythm repetition, 1 bar: 39.67% (eligible files=14)
+  Pitch/rhythm repetition, 2 bars: 28.24% (eligible files=14)
+  Pitch/rhythm repetition, 4 bars: 22.56% (eligible files=13)
+  Onset Jaccard, combined tracks: 65.74% (eligible files=14)
+  Onset Jaccard, mean track: 64.45% (eligible files=14)
+  Samples=20; MIDI=20; valid=14; missing=0; skipped=0; errors=6
+
+ground_truth/SymphonyNet_Dataset_MXL_abci
+  Pitch/rhythm repetition, 1 bar: 38.43% (eligible files=20)
+  Pitch/rhythm repetition, 2 bars: 25.89% (eligible files=20)
+  Pitch/rhythm repetition, 4 bars: 16.95% (eligible files=20)
+  Onset Jaccard, combined tracks: 68.66% (eligible files=20)
+  Onset Jaccard, mean track: 48.25% (eligible files=20)
+  Samples=20; MIDI=20; valid=20; missing=0; skipped=0; errors=0
+
+ground_truth/Wikifonia_Dataset_MXL_abci
+  Pitch/rhythm repetition, 1 bar: N/A (eligible files=0)
+  Pitch/rhythm repetition, 2 bars: N/A (eligible files=0)
+  Pitch/rhythm repetition, 4 bars: N/A (eligible files=0)
+  Onset Jaccard, combined tracks: N/A (eligible files=0)
+  Onset Jaccard, mean track: N/A (eligible files=0)
+  Samples=20; MIDI=20; valid=0; missing=0; skipped=0; errors=20
+
